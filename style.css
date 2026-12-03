@@ -1,0 +1,107 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #F0EAFE;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    background-color: #101B45;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    color: #FFB6D5;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Navigation */
+nav {
+    background-color: #182653;
+    text-align: center;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FF8FBE;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 30px auto;
+    padding: 35px;
+    width: 85%;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(16, 27, 69, 0.08);
+    border-left: 5px solid #FF8FBE;
+}
+
+section h2 {
+    color: #182653;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #101B45;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    section {
+        width: 94%;
+        padding: 22px;
+    }
+}
